@@ -53,7 +53,7 @@
         #fb-gate-err { font-size: 12px; color: #e05252; margin-top: 0.5rem; min-height: 16px; }
       </style>
       <div id="fb-gate-box">
-        <img src="logo.svg" alt="FeelBack">
+        <img src="/logo.svg" alt="FeelBack">
         <h2>Accès restreint</h2>
         <p>Ce site est en accès privé.<br>Entrez le mot de passe pour continuer.</p>
         <div id="fb-gate-wrap">
@@ -107,7 +107,7 @@
   function init() {
   const path = window.location.pathname;
   const isIndex = path.endsWith('index.html') || path.endsWith('/') || path === '';
-  const base = isIndex ? '' : 'index.html';
+  const base = isIndex ? '' : '/index.html';
 
   // Inject all navbar styles
   const style = document.createElement('style');
@@ -246,22 +246,31 @@
 
   const nav = document.createElement('nav');
   nav.innerHTML = `
-    <a class="logo" href="index.html">
+    <a class="logo" href="/index.html">
       <div class="logo-mark">
-        <img src="logo.svg" width="20" height="20" alt="FeelBack logo">
+        <img src="/logo.svg" width="20" height="20" alt="FeelBack logo">
       </div>
       <span class="logo-text">Feel<span>Back</span></span>
     </a>
     <ul class="nav-links">
-      <li class="nav-item"><a href="${base}#vision">Vision</a></li>
+      <li class="nav-item">
+        <a href="${base}#vision">Vision</a>
+        <div class="dropdown">
+          <span class="drop-label">Fondements</span>
+          <hr class="drop-sep">
+          <a href="${base}#vision">Vue d'ensemble</a>
+          <a href="/pages/vision/modele-decisionnel.html">Modèle décisionnel</a>
+          <a href="/pages/vision/modele-economique.html">Modèle économique</a>
+        </div>
+      </li>
       <li class="nav-item">
         <a href="${base}#produit">Produit</a>
         <div class="dropdown">
           <span class="drop-label">Nos solutions</span>
           <hr class="drop-sep">
           <a href="${base}#produit">Vue d'ensemble</a>
-          <a href="produit-individuel.html">Santé mentale individuelle</a>
-          <a href="produit-collectif.html">Santé mentale collective</a>
+          <a href="/pages/products/produit-individuel.html">Santé mentale individuelle</a>
+          <a href="/pages/products/produit-collectif.html">Santé mentale collective</a>
         </div>
       </li>
       <li class="nav-item">
@@ -270,8 +279,8 @@
           <span class="drop-label">Les communs</span>
           <hr class="drop-sep">
           <a href="${base}#communs">Vue d'ensemble</a>
-          <a href="modele-economique.html">Modèle économique</a>
-          <a href="modele-decisionnel.html">Modèle décisionnel</a>
+          <a href="/pages/communs/donnees-agregation.html">Agrégation &amp; protection des données</a>
+          <a href="/pages/communs/outil-recherche.html">Outil utile à la recherche</a>
         </div>
       </li>
       <li class="nav-item">
@@ -280,8 +289,8 @@
           <span class="drop-label">Vous êtes…</span>
           <hr class="drop-sep">
           <a href="${base}#rejoindre">Vue d'ensemble</a>
-          <a href="rejoindre.html">Comme collaborateur</a>
-          <a href="partenaire.html">Comme partenaire</a>
+          <a href="/pages/rejoindre/rejoindre.html">Comme collaborateur</a>
+          <a href="/pages/rejoindre/partenaire.html">Comme partenaire</a>
         </div>
       </li>
     </ul>
@@ -290,18 +299,22 @@
       <span></span><span></span><span></span>
     </button>
     <div class="nav-mobile" id="navMobile">
-      <span class="mob-group-label">Navigation</span>
-      <a href="${base}#vision">Vision</a>
+      <span class="mob-group-label">Vision</span>
+      <a href="${base}#vision" class="mob-sub">Vue d'ensemble</a>
+      <a href="/pages/vision/modele-decisionnel.html" class="mob-sub">Modèle décisionnel</a>
+      <a href="/pages/vision/modele-economique.html" class="mob-sub">Modèle économique</a>
       <span class="mob-group-label">Communs</span>
       <a href="${base}#communs" class="mob-sub">Vue d'ensemble</a>
-      <a href="modele-economique.html" class="mob-sub">Modèle économique</a>
-      <a href="modele-decisionnel.html" class="mob-sub">Modèle décisionnel</a>
+      <a href="/pages/communs/donnees-agregation.html" class="mob-sub">Agrégation &amp; protection des données</a>
+      <a href="/pages/communs/outil-recherche.html" class="mob-sub">Outil utile à la recherche</a>
       <span class="mob-group-label">Produit</span>
-      <a href="produit-individuel.html" class="mob-sub">Santé mentale individuelle</a>
-      <a href="produit-collectif.html" class="mob-sub">Santé mentale collective</a>
+      <a href="${base}#produit" class="mob-sub">Vue d'ensemble</a>
+      <a href="/pages/products/produit-individuel.html" class="mob-sub">Santé mentale individuelle</a>
+      <a href="/pages/products/produit-collectif.html" class="mob-sub">Santé mentale collective</a>
       <span class="mob-group-label">Rejoindre</span>
-      <a href="rejoindre.html" class="mob-sub">Comme collaborateur</a>
-      <a href="partenaire.html" class="mob-sub">Comme partenaire</a>
+      <a href="${base}#rejoindre" class="mob-sub">Vue d'ensemble</a>
+      <a href="/pages/rejoindre/rejoindre.html" class="mob-sub">Comme collaborateur</a>
+      <a href="/pages/rejoindre/partenaire.html" class="mob-sub">Comme partenaire</a>
       <a href="https://drive.google.com/drive/folders/1YDlfqSPVTVewPGZG9AequrQ0gIMIS3y9?usp=drive_link" target="_blank" class="mob-cta">Demander l'accès au drive</a>
     </div>
   `;

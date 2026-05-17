@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Outil utile à la recherche — FeelBack</title>
+  <link rel="icon" type="image/svg+xml" href="../../logo.svg">
+  <script src="../../nav.js"></script>
+</head>
+<body>
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  :root{
+    --b50:#E6F1FB;--b100:#B5D4F4;--b200:#85B7EB;--b400:#378ADD;--b600:#185FA5;--b800:#0C447C;--b900:#042C53;
+    --color-background-primary:#ffffff;--color-background-secondary:#f5f7fa;
+    --color-text-primary:#042C53;--color-text-secondary:#5a6a80;
+    --color-border-tertiary:#e2e8f0;--border-radius-md:8px;--border-radius-lg:14px;
+    --font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+  }
+  body{font-family:var(--font-sans);background:var(--color-background-primary);color:var(--color-text-primary)}
+  section{padding:5rem 2.5rem}
+  .container{max-width:900px;margin:0 auto}
+  .section-label{font-size:11px;font-weight:500;text-transform:uppercase;letter-spacing:1.8px;color:var(--b400);margin-bottom:0.75rem}
+  h1{font-size:44px;font-weight:500;line-height:1.18;color:var(--b900);max-width:700px;letter-spacing:-0.7px}
+  h1 em{font-style:normal;color:var(--b400)}
+  h2{font-size:28px;font-weight:500;color:var(--b900);letter-spacing:-0.4px;line-height:1.3;margin-bottom:1rem}
+  .hero-sub{font-size:17px;color:var(--color-text-secondary);max-width:580px;line-height:1.7;margin-top:1.25rem}
+  .tag{display:inline-block;font-size:12px;font-weight:500;color:var(--b800);background:var(--b50);border:0.5px solid var(--b100);border-radius:20px;padding:4px 14px;margin-bottom:1.25rem;letter-spacing:0.3px}
+  .section-intro{font-size:16px;color:var(--color-text-secondary);line-height:1.7;margin-top:0.75rem;max-width:640px}
+  .cta-btn{background:var(--b600);color:#fff;border:none;border-radius:var(--border-radius-md);padding:9px 20px;font-size:14px;cursor:pointer;font-weight:500;transition:background 0.2s;text-decoration:none;display:inline-block}
+  .cta-btn:hover{background:var(--b800)}
+  .cta-btn.outline{background:transparent;color:var(--b600);border:0.5px solid var(--b400)}
+  .cta-btn.outline:hover{background:var(--b50)}
+  .sep{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:0}
+  .ico-svg{width:18px;height:18px;stroke:var(--b400);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+  .feat-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
+  .feat{display:flex;gap:14px;align-items:flex-start;padding:1.5rem;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg)}
+  .feat-ico{width:36px;height:36px;border-radius:var(--border-radius-md);background:var(--b50);flex-shrink:0;display:flex;align-items:center;justify-content:center}
+  .feat h4{font-size:15px;font-weight:500;color:var(--b900);margin-bottom:5px}
+  .feat p{font-size:13px;color:var(--color-text-secondary);line-height:1.65}
+  .placeholder{background:var(--b50);border:0.5px solid var(--b100);border-radius:var(--border-radius-lg);padding:2rem;margin-top:2rem;color:var(--b600);font-size:14px;font-style:italic}
+  footer{border-top:0.5px solid var(--color-border-tertiary);padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:center;background:var(--color-background-primary);flex-wrap:wrap;gap:1rem}
+  footer p{font-size:13px;color:var(--color-text-secondary)}
+  .footer-links{display:flex;gap:1.5rem}
+  .footer-links a{font-size:13px;color:var(--color-text-secondary);text-decoration:none}
+  .footer-links a:hover{color:var(--b600)}
+  @media(max-width:768px){section{padding:3rem 1.25rem !important}.feat-list{grid-template-columns:1fr !important}h1{font-size:30px !important}h2{font-size:22px !important}}
+</style>
+
+<!-- Hero -->
+<section style="padding-top:6rem;padding-bottom:4rem;background:linear-gradient(180deg,var(--b50) 0%,transparent 100%)">
+  <div class="container">
+    <div class="tag">Communs · Recherche</div>
+    <h1>Un outil utile<br><em>à la recherche</em></h1>
+    <p class="hero-sub">FeelBack améliore l'expérience de recherche — en facilitant le recueil de données longitudinales, la validation de protocoles et l'accès à des cohortes structurées.</p>
+    <div style="margin-top:2.5rem;display:flex;gap:12px;flex-wrap:wrap">
+      <a href="/index.html#communs" class="cta-btn outline">← Retour aux Communs</a>
+    </div>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- Research experience -->
+<section>
+  <div class="container">
+    <p class="section-label">Research experience</p>
+    <h2>Améliorer le recueil de données</h2>
+    <p class="section-intro">[ À structurer — comment FeelBack réduit la friction du recueil, améliore la qualité des données et facilite le suivi longitudinal en conditions écologiques ]</p>
+    <div class="feat-list">
+      <div class="feat">
+        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M12 2a5 5 0 1 0 0 10A5 5 0 0 0 12 2zM4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></div>
+        <div><h4>Cohortes structurées</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
+        <div><h4>Données longitudinales</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <div><h4>Protocoles validés</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+        <div><h4>Open access & publication</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer — modalités de publication des résultats ]</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- Accès chercheurs -->
+<section style="background:var(--color-background-secondary)">
+  <div class="container">
+    <p class="section-label">Accès</p>
+    <h2>Conditions d'accès pour les chercheurs</h2>
+    <p class="section-intro">[ À structurer — modalités pratiques : statuts, accès aux données agrégées, co-développement de protocoles, conditions de co-authorship ]</p>
+    <div class="placeholder">[ Tableau des conditions d'accès à développer ]</div>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- Psychiatrie computationnelle -->
+<section>
+  <div class="container">
+    <p class="section-label">Psychiatrie computationnelle</p>
+    <h2>Un terrain pour les modèles computationnels</h2>
+    <p class="section-intro">[ À structurer — comment FeelBack sert de terrain de validation pour les modèles bayésiens, de deep learning appliqués au signal clinique ]</p>
+    <div class="placeholder">[ À développer avec les partenaires chercheurs ]</div>
+  </div>
+</section>
+
+<hr class="sep">
+
+<!-- CTA -->
+<section style="background:var(--b900);text-align:center">
+  <div class="container" style="max-width:620px">
+    <p class="section-label" style="color:var(--b200)">Partenariat recherche</p>
+    <h2 style="color:#fff;margin-bottom:1rem">Vous êtes chercheur ou institut de recherche ?</h2>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a href="/pages/rejoindre/partenaire.html" class="cta-btn" style="padding:12px 28px;font-size:15px;background:var(--b400)">Devenir partenaire recherche →</a>
+      <a href="/pages/communs/donnees-agregation.html" class="cta-btn" style="padding:12px 28px;font-size:15px;background:rgba(255,255,255,0.12);color:#fff">Agrégation & protection des données</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 FeelBack — Tous droits réservés</p>
+  <div class="footer-links">
+    <a href="/index.html#vision">Vision</a>
+    <a href="/index.html#produit">Produit</a>
+    <a href="/index.html#communs">Communs</a>
+    <a href="/pages/rejoindre/rejoindre.html">Rejoindre</a>
+  </div>
+</footer>
+</body>
+</html>

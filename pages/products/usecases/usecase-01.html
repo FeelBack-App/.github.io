@@ -3,22 +3,18 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Santé mentale individuelle — FeelBack</title>
-  <link rel="icon" type="image/svg+xml" href="logo.svg">
-  <script src="nav.js"></script>
+  <title>Cas d'usage 01 — FeelBack</title>
+  <link rel="icon" type="image/svg+xml" href="../../../logo.svg">
+  <script src="../../../nav.js"></script>
 </head>
 <body>
 <style>
   *{box-sizing:border-box;margin:0;padding:0}
   :root{
     --b50:#E6F1FB;--b100:#B5D4F4;--b200:#85B7EB;--b400:#378ADD;--b600:#185FA5;--b800:#0C447C;--b900:#042C53;
-    --color-background-primary:#ffffff;
-    --color-background-secondary:#f5f7fa;
-    --color-text-primary:#042C53;
-    --color-text-secondary:#5a6a80;
-    --color-border-tertiary:#e2e8f0;
-    --border-radius-md:8px;
-    --border-radius-lg:14px;
+    --color-background-primary:#ffffff;--color-background-secondary:#f5f7fa;
+    --color-text-primary:#042C53;--color-text-secondary:#5a6a80;
+    --color-border-tertiary:#e2e8f0;--border-radius-md:8px;--border-radius-lg:14px;
     --font-sans:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
   }
   body{font-family:var(--font-sans);background:var(--color-background-primary);color:var(--color-text-primary)}
@@ -33,91 +29,83 @@
   .section-intro{font-size:16px;color:var(--color-text-secondary);line-height:1.7;margin-top:0.75rem;max-width:640px}
   .cta-btn{background:var(--b600);color:#fff;border:none;border-radius:var(--border-radius-md);padding:9px 20px;font-size:14px;cursor:pointer;font-weight:500;transition:background 0.2s;text-decoration:none;display:inline-block}
   .cta-btn:hover{background:var(--b800)}
+  .cta-btn.outline{background:transparent;color:var(--b600);border:0.5px solid var(--b400)}
+  .cta-btn.outline:hover{background:var(--b50)}
   .sep{border:none;border-top:0.5px solid var(--color-border-tertiary);margin:0}
   .ico-svg{width:18px;height:18px;stroke:var(--b400);fill:none;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
-  /* Feature blocks */
-  .feat-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2.5rem}
+  .feat-list{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:2rem}
   .feat{display:flex;gap:14px;align-items:flex-start;padding:1.5rem;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg)}
   .feat-ico{width:36px;height:36px;border-radius:var(--border-radius-md);background:var(--b50);flex-shrink:0;display:flex;align-items:center;justify-content:center}
   .feat h4{font-size:15px;font-weight:500;color:var(--b900);margin-bottom:5px}
   .feat p{font-size:13px;color:var(--color-text-secondary);line-height:1.65}
-  /* Steps */
-  .steps{margin-top:2.5rem;display:flex;flex-direction:column;gap:1.25rem}
+  .steps{margin-top:2rem;display:flex;flex-direction:column;gap:1.25rem}
   .step{display:flex;gap:1.25rem;align-items:flex-start}
   .step-num{width:32px;height:32px;border-radius:50%;background:var(--b800);color:#fff;font-size:13px;font-weight:600;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px}
   .step-body h4{font-size:15px;font-weight:500;color:var(--b900);margin-bottom:4px}
   .step-body p{font-size:14px;color:var(--color-text-secondary);line-height:1.65}
-  /* Hero accent */
+  .placeholder{background:var(--b50);border:0.5px solid var(--b100);border-radius:var(--border-radius-lg);padding:2rem;margin-top:2rem;color:var(--b600);font-size:14px;font-style:italic}
   .hero-accent{background:var(--b50);border:0.5px solid var(--b100);border-radius:var(--border-radius-lg);padding:2.5rem 3rem;margin-top:3rem}
   .hero-accent p{font-size:16px;color:var(--b800);line-height:1.7}
-  .hero-accent strong{color:var(--b600);font-weight:500}
   footer{border-top:0.5px solid var(--color-border-tertiary);padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:center;background:var(--color-background-primary);flex-wrap:wrap;gap:1rem}
   footer p{font-size:13px;color:var(--color-text-secondary)}
   .footer-links{display:flex;gap:1.5rem}
   .footer-links a{font-size:13px;color:var(--color-text-secondary);text-decoration:none}
   .footer-links a:hover{color:var(--b600)}
-  @media(max-width:768px){
-    .steps{gap:1rem}
-    .hero-accent{padding:1.5rem}
-  }
+  @media(max-width:768px){section{padding:3rem 1.25rem !important}.feat-list{grid-template-columns:1fr !important}h1{font-size:30px !important}h2{font-size:22px !important}.hero-accent{padding:1.5rem}}
 </style>
-
-
 
 <!-- Hero -->
 <section style="padding-top:6rem;padding-bottom:4rem;background:linear-gradient(180deg,var(--b50) 0%,transparent 100%)">
   <div class="container">
-    <div class="tag">Produit · Individuel</div>
-    <h1>Un outil de suivi<br><em>pour le clinicien</em></h1>
-    <p class="hero-sub">FeelBack donne aux cliniciens une lecture longitudinale et structurée de chaque patient — en distinguant les déterminants intra-individuels des facteurs environnementaux, sur la durée.</p>
+    <div class="tag">Cas d'usage · 01</div>
+    <h1>[ Titre du premier<br><em>cas d'usage ]</em></h1>
+    <p class="hero-sub">[ Description courte du contexte clinique ou organisationnel — à définir avec l'équipe ]</p>
     <div style="margin-top:2.5rem;display:flex;gap:12px;flex-wrap:wrap">
-      <a href="rejoindre.html" class="cta-btn">Rejoindre en accès anticipé</a>
-      <a href="partenaire.html" class="cta-btn outline">Devenir partenaire clinique</a>
+      <a href="/pages/rejoindre/rejoindre.html" class="cta-btn">Rejoindre en accès anticipé</a>
+      <a href="/pages/products/produit-individuel.html" class="cta-btn outline">← Retour au produit</a>
+    </div>
+    <div class="hero-accent">
+      <p>[ Accroche du problème — ce que le cas d'usage résout, en une ou deux phrases ]</p>
     </div>
   </div>
 </section>
 
 <hr class="sep">
 
-<!-- Problème -->
+<!-- Contexte -->
 <section>
   <div class="container">
-    <p class="section-label">Le problème</p>
-    <h2>Ce que les outils existants ne font pas</h2>
-    <p class="section-intro">Les échelles et questionnaires standards capturent un état à un instant T. Ils ne permettent pas de distinguer la part dispositionnelle — propre au patient — de la part situationnelle — liée à son environnement. Cette confusion ralentit le diagnostic et rend les ajustements thérapeutiques moins précis.</p>
-    <div class="hero-accent">
-      <p>Un même score d'anxiété peut refléter une <strong>vulnérabilité biographique stable</strong> ou une <strong>pression contextuelle transitoire</strong>. Sans cette décomposition, l'intervention reste approximative.</p>
-    </div>
+    <p class="section-label">Contexte</p>
+    <h2>La situation de départ</h2>
+    <p class="section-intro">[ À structurer — décrire le profil type, la situation clinique ou organisationnelle, les difficultés rencontrées avec les outils actuels ]</p>
+    <div class="placeholder">[ Description du contexte à développer ]</div>
   </div>
 </section>
 
 <hr class="sep">
 
-<!-- Fonctionnalités -->
+<!-- Ce que FeelBack apporte -->
 <section style="background:var(--color-background-secondary)">
   <div class="container">
-    <p class="section-label">Ce que FeelBack apporte</p>
-    <h2>Une décomposition causale du signal patient</h2>
+    <p class="section-label">La réponse FeelBack</p>
+    <h2>Ce que l'outil permet ici</h2>
+    <p class="section-intro">[ À structurer — quelles fonctionnalités sont mobilisées, dans quel ordre, avec quel bénéfice ]</p>
     <div class="feat-list">
       <div class="feat">
         <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></div>
-        <div><h4>Facteurs intra-sujet</h4><p>Mise en évidence des patterns psychobiologiques stables — traits, histoire, vulnérabilités constitutionnelles — propres à chaque patient.</p></div>
-      </div>
-      <div class="feat">
-        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg></div>
-        <div><h4>Facteurs extra-sujet</h4><p>Quantification des pressions contextuelles — professionnelles, relationnelles, sociales — et de leur contribution à l'état clinique observé.</p></div>
+        <div><h4>[ Bénéfice 1 ]</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
       </div>
       <div class="feat">
         <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg></div>
-        <div><h4>Suivi longitudinal structuré</h4><p>Trajectoire patient sur la durée, avec détection automatique des ruptures de tendance et alertes cliniques avant décompensation.</p></div>
+        <div><h4>[ Bénéfice 2 ]</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
+        <div><h4>[ Bénéfice 3 ]</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
       </div>
       <div class="feat">
         <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></div>
-        <div><h4>Données souveraines</h4><p>Architecture sans exploitation commerciale. Les données du patient lui appartiennent ; le clinicien y accède selon des droits explicitement définis.</p></div>
-      </div>
-      <div class="feat" style="grid-column:1/-1">
-        <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg></div>
-        <div><h4>Modèles de psychiatrie computationnelle</h4><p>Intégration des avancées récentes en modélisation bayésienne et machine learning appliquées au signal clinique individuel — conçus avec et pour des praticiens.</p></div>
+        <div><h4>[ Bénéfice 4 ]</h4><p class="placeholder" style="margin-top:0;padding:0.75rem;font-size:13px">[ À structurer ]</p></div>
       </div>
     </div>
   </div>
@@ -125,31 +113,31 @@
 
 <hr class="sep">
 
-<!-- Comment ça marche -->
+<!-- Déroulé -->
 <section>
   <div class="container">
-    <p class="section-label">Fonctionnement</p>
-    <h2>Du signal au rapport clinique</h2>
+    <p class="section-label">Déroulé</p>
+    <h2>Comment ça se passe concrètement</h2>
     <div class="steps">
       <div class="step">
         <div class="step-num">1</div>
         <div class="step-body">
-          <h4>Recueil structuré</h4>
-          <p>Le patient renseigne des questionnaires validés cliniquement et des données contextuelles déclaratives, à intervalles définis par le clinicien. Aucune donnée passive collectée sans consentement explicite.</p>
+          <h4>[ Étape 1 ]</h4>
+          <p class="placeholder" style="padding:0.75rem;font-size:13px">[ À structurer ]</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">2</div>
         <div class="step-body">
-          <h4>Décomposition causale</h4>
-          <p>Les modèles FeelBack séparent la variance intra-sujet (trait, histoire) de la variance extra-sujet (contexte, situation) sur la trajectoire du patient.</p>
+          <h4>[ Étape 2 ]</h4>
+          <p class="placeholder" style="padding:0.75rem;font-size:13px">[ À structurer ]</p>
         </div>
       </div>
       <div class="step">
         <div class="step-num">3</div>
         <div class="step-body">
-          <h4>Interface clinicien</h4>
-          <p>Tableau de bord par patient : trajectoires temporelles, décomposition causale, alertes, et export structuré pour la supervision ou le dossier médical.</p>
+          <h4>[ Étape 3 ]</h4>
+          <p class="placeholder" style="padding:0.75rem;font-size:13px">[ À structurer ]</p>
         </div>
       </div>
     </div>
@@ -162,11 +150,11 @@
 <section style="background:var(--b900);text-align:center">
   <div class="container" style="max-width:620px">
     <p class="section-label" style="color:var(--b200)">Partenariat clinique</p>
-    <h2 style="color:#fff;margin-bottom:1rem">Vous êtes clinicien ou chercheur ?</h2>
-    <p style="font-size:16px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:2rem">FeelBack se construit avec des praticiens. Nous cherchons des cliniciens partenaires pour co-développer les protocoles, valider les modèles et accéder à la plateforme en avant-première.</p>
+    <h2 style="color:#fff;margin-bottom:1rem">Ce cas vous parle ?</h2>
+    <p style="font-size:16px;color:rgba(255,255,255,0.6);line-height:1.7;margin-bottom:2rem">[ Phrase d'appel à l'action adaptée au contexte du cas d'usage ]</p>
     <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
-      <a href="partenaire.html" class="cta-btn" style="padding:12px 28px;font-size:15px">Devenir partenaire clinique</a>
-      <a href="rejoindre.html" class="cta-btn" style="padding:12px 28px;font-size:15px;background:rgba(255,255,255,0.12);color:#fff">Rejoindre l'équipe</a>
+      <a href="/pages/rejoindre/partenaire.html" class="cta-btn" style="padding:12px 28px;font-size:15px">Devenir partenaire clinique</a>
+      <a href="/pages/rejoindre/rejoindre.html" class="cta-btn" style="padding:12px 28px;font-size:15px;background:rgba(255,255,255,0.12);color:#fff">Rejoindre l'équipe</a>
     </div>
   </div>
 </section>
@@ -174,10 +162,10 @@
 <footer>
   <p>© 2026 FeelBack — Tous droits réservés</p>
   <div class="footer-links">
-    <a href="index.html#vision">Vision</a>
-    <a href="index.html#produit">Produit</a>
-    <a href="index.html#communs">Communs</a>
-    <a href="rejoindre.html">Rejoindre</a>
+    <a href="/index.html#vision">Vision</a>
+    <a href="/index.html#produit">Produit</a>
+    <a href="/pages/products/produit-individuel.html">Santé mentale individuelle</a>
+    <a href="/pages/rejoindre/rejoindre.html">Rejoindre</a>
   </div>
 </footer>
 </body>

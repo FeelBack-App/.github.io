@@ -166,6 +166,11 @@
         <p>Des modèles entraînés sur des signaux individuels longitudinaux pour détecter des patterns invisibles à l'œil nu.</p>
       </div>
     </div>
+
+    <div style="display:flex;gap:12px;margin-top:2.5rem;flex-wrap:wrap;justify-content:center">
+      <a href="/pages/vision/modele-decisionnel.html" class="cta-btn" style="font-size:14px;padding:11px 26px">Modèle décisionnel →</a>
+      <a href="/pages/vision/modele-economique.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px">Modèle économique →</a>
+    </div>
   </div>
 </section>
 
@@ -224,8 +229,8 @@
     </div>
 
     <div style="display:flex;gap:12px;margin-top:2.5rem;flex-wrap:wrap;justify-content:center">
-      <a href="produit-individuel.html" class="cta-btn" style="font-size:14px;padding:11px 26px">Santé mentale individuelle →</a>
-      <a href="produit-collectif.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px">Santé mentale collective →</a>
+      <a href="/pages/products/produit-individuel.html" class="cta-btn" style="font-size:14px;padding:11px 26px">Santé mentale individuelle →</a>
+      <a href="/pages/products/produit-collectif.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px">Santé mentale collective →</a>
     </div>
   </div>
 </section>
@@ -259,8 +264,8 @@
       </div>
 
       <div style="display:flex;gap:12px;margin-top:2rem;flex-wrap:wrap;justify-content:center">
-        <a href="modele-decisionnel.html" class="cta-btn" style="font-size:14px;padding:11px 26px;background:var(--b400)">Modèle décisionnel →</a>
-        <a href="modele-economique.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px;border-color:var(--b400);color:var(--b200)">Modèle économique →</a>
+        <a href="/pages/communs/donnees-agregation.html" class="cta-btn" style="font-size:14px;padding:11px 26px;background:var(--b400)">Agrégation &amp; protection des données →</a>
+        <a href="/pages/communs/outil-recherche.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px;border-color:var(--b400);color:var(--b200)">Outil utile à la recherche →</a>
       </div>
     </div>
   </div>
@@ -295,28 +300,53 @@
       </div>
 
       <div>
-        <p style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px;color:var(--b400);margin-bottom:0.75rem">Partenaire</p>
-        <div class="feat-list" style="margin-top:0;grid-template-columns:1fr 1fr 1fr">
-          <div class="feat">
-            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
-            <div><h4>Établissements de soin</h4><p>Intégrez le suivi dans votre pratique clinique, contribuez aux protocoles et bénéficiez des données agrégées pour améliorer vos conditions de travail.</p></div>
+        <p style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px;color:var(--b400);margin-bottom:1rem">Partenaire</p>
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem">
+
+          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
+            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire clinique</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <img src="assets/partners/clinic/mock.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire clinique">
+              </div>
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
+              </div>
+            </div>
           </div>
-          <div class="feat">
-            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
-            <div><h4>Organisations &amp; entreprises</h4><p>Accédez aux tableaux de bord collectifs pour piloter la santé psychique de vos équipes — dans le respect absolu des données individuelles.</p></div>
+
+          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
+            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire recherche</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <img src="assets/partners/research/mock3.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire recherche">
+              </div>
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
+              </div>
+            </div>
           </div>
-          <div class="feat">
-            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg></div>
-            <div><h4>Instituts de recherche</h4><p>Accédez aux données longitudinales agrégées, co-construisez les protocoles et publiez en open access dans le cadre du commun scientifique.</p></div>
+
+          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
+            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire industriel</p>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <img src="assets/partners/industrial/mock2.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire industriel">
+              </div>
+              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
+                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
+              </div>
+            </div>
           </div>
+
         </div>
       </div>
 
     </div>
 
     <div style="display:flex;gap:12px;margin-top:2.5rem;flex-wrap:wrap;justify-content:center">
-      <a href="rejoindre.html" class="cta-btn" style="font-size:14px;padding:11px 26px">Devenir collaborateur →</a>
-      <a href="partenaire.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px">Devenir partenaire →</a>
+      <a href="/pages/rejoindre/rejoindre.html" class="cta-btn" style="font-size:14px;padding:11px 26px">Devenir collaborateur →</a>
+      <a href="/pages/rejoindre/partenaire.html" class="cta-btn outline" style="font-size:14px;padding:11px 26px">Devenir partenaire →</a>
     </div>
   </div>
 </section>
