@@ -300,45 +300,20 @@
       </div>
 
       <div>
-        <p style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px;color:var(--b400);margin-bottom:1rem">Partenaire</p>
-        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem">
-
-          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
-            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire clinique</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <img src="assets/partners/clinic/mock.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire clinique">
-              </div>
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
-              </div>
-            </div>
+        <p style="font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:1.6px;color:var(--b400);margin-bottom:0.75rem">Partenaire</p>
+        <div class="feat-list" style="margin-top:0;grid-template-columns:1fr 1fr 1fr">
+          <div class="feat">
+            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg></div>
+            <div><h4>Partenaire clinique</h4><p>Établissements de soin, cliniques et hôpitaux qui ancrent FeelBack dans des environnements thérapeutiques réels et contribuent à la validation clinique.</p></div>
           </div>
-
-          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
-            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire recherche</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <img src="assets/partners/research/mock3.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire recherche">
-              </div>
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
-              </div>
-            </div>
+          <div class="feat">
+            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg></div>
+            <div><h4>Partenaire recherche</h4><p>Instituts et laboratoires universitaires qui exploitent les données agrégées pour produire des connaissances en psychiatrie computationnelle.</p></div>
           </div>
-
-          <div style="background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:var(--border-radius-lg);padding:1.25rem">
-            <p style="font-size:10px;font-weight:600;text-transform:uppercase;letter-spacing:1.4px;color:var(--b400);margin-bottom:1rem">Partenaire industriel</p>
-            <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px solid var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <img src="assets/partners/industrial/mock2.svg" style="height:24px;width:auto;opacity:0.55" alt="Partenaire industriel">
-              </div>
-              <div style="height:40px;padding:6px 16px;background:var(--color-background-secondary);border:0.5px dashed var(--color-border-tertiary);border-radius:6px;display:flex;align-items:center">
-                <span style="font-size:11px;color:var(--color-text-secondary)">+ à venir</span>
-              </div>
-            </div>
+          <div class="feat">
+            <div class="feat-ico"><svg class="ico-svg" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div>
+            <div><h4>Partenaire industriel</h4><p>Entreprises et organisations qui déploient FeelBack auprès de leurs équipes et contribuent à financer le développement des communs.</p></div>
           </div>
-
         </div>
       </div>
 
@@ -350,6 +325,51 @@
     </div>
   </div>
 </section>
+
+<!-- ── Bandeau partenaires ── -->
+<div style="border-top:0.5px solid var(--color-border-tertiary);border-bottom:0.5px solid var(--color-border-tertiary);background:var(--color-background-secondary);padding:4rem 0">
+  <div style="max-width:1100px;margin:0 auto;padding:0 2rem">
+
+    <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:1rem;margin-bottom:2.5rem">
+      <p style="font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:1.8px;color:var(--b400);margin:0">Ils nous font confiance et construisent FeelBack avec nous</p>
+      <div id="partner-filters" style="display:flex;gap:8px;flex-wrap:wrap">
+        <button onclick="filterPartners('all')" class="pfilt active" style="font-size:12px;padding:6px 16px;border-radius:20px;border:0.5px solid var(--color-border-tertiary);background:var(--b600);color:#fff;cursor:pointer;font-weight:500;transition:all .15s">Tous</button>
+        <button onclick="filterPartners('clinique')" class="pfilt" style="font-size:12px;padding:6px 16px;border-radius:20px;border:0.5px solid var(--color-border-tertiary);background:transparent;color:var(--color-text-secondary);cursor:pointer;font-weight:500;transition:all .15s">Clinique</button>
+        <button onclick="filterPartners('recherche')" class="pfilt" style="font-size:12px;padding:6px 16px;border-radius:20px;border:0.5px solid var(--color-border-tertiary);background:transparent;color:var(--color-text-secondary);cursor:pointer;font-weight:500;transition:all .15s">Recherche</button>
+        <button onclick="filterPartners('industriel')" class="pfilt" style="font-size:12px;padding:6px 16px;border-radius:20px;border:0.5px solid var(--color-border-tertiary);background:transparent;color:var(--color-text-secondary);cursor:pointer;font-weight:500;transition:all .15s">Industriel</button>
+      </div>
+    </div>
+
+    <div id="partner-logos" style="display:flex;flex-wrap:wrap;gap:16px;align-items:stretch">
+      <div class="plogo" data-type="clinique" style="min-width:200px;padding:2rem 2.5rem;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem">
+        <img src="assets/partners/clinic/mock.svg" style="height:64px;width:auto;opacity:0.65" alt="Partenaire clinique">
+        <span style="font-size:11px;color:var(--b400);text-transform:uppercase;letter-spacing:1.2px;font-weight:600">Clinique</span>
+      </div>
+      <div class="plogo" data-type="recherche" style="min-width:200px;padding:2rem 2.5rem;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem">
+        <img src="assets/partners/research/mock3.svg" style="height:64px;width:auto;opacity:0.65" alt="Partenaire recherche">
+        <span style="font-size:11px;color:var(--b400);text-transform:uppercase;letter-spacing:1.2px;font-weight:600">Recherche</span>
+      </div>
+      <div class="plogo" data-type="industriel" style="min-width:200px;padding:2rem 2.5rem;background:var(--color-background-primary);border:0.5px solid var(--color-border-tertiary);border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem">
+        <img src="assets/partners/industrial/mock2.svg" style="height:64px;width:auto;opacity:0.65" alt="Partenaire industriel">
+        <span style="font-size:11px;color:var(--b400);text-transform:uppercase;letter-spacing:1.2px;font-weight:600">Industriel</span>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<script>
+function filterPartners(type) {
+  document.querySelectorAll('.plogo').forEach(el => {
+    el.style.display = (type === 'all' || el.dataset.type === type) ? 'flex' : 'none';
+  });
+  document.querySelectorAll('.pfilt').forEach(btn => {
+    const isActive = btn.getAttribute('onclick').includes("'" + type + "'");
+    btn.style.background = isActive ? 'var(--b600)' : 'transparent';
+    btn.style.color = isActive ? '#fff' : 'var(--color-text-secondary)';
+  });
+}
+</script>
 
 <footer>
   <p>© 2026 FeelBack — Tous droits réservés</p>
