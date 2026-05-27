@@ -23,6 +23,7 @@ Usage :
 
 import argparse
 import json
+import os
 import re
 from pathlib import Path
 
@@ -57,7 +58,7 @@ def build_figures_block(slug: str, figures: list[str], html_path: Path) -> str:
     for fig_path_str in figures:
         fig_path = REPO_ROOT / fig_path_str
         # Chemin relatif depuis la page HTML vers l'image
-        rel = fig_path.relative_to(html_path.parent)
+        rel = os.path.relpath(fig_path, html_path.parent)
         lines.append(
             f'  <img src="{rel}" alt="{slug}" '
             f'style="width:100%;border-radius:12px;border:0.5px solid var(--color-border-tertiary)">'
