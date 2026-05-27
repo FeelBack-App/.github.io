@@ -1,0 +1,7 @@
+dans _source j'ai importé un pptx avec des slides : une slide par schema, j'aimerais construire un process automatique qui permettent disséminer les différentes figures au bon endroit dans le site (chaque slide est rattachée à la page à laquelle elle se rapporte par des liens urls tu verras...). Je pense que pour l'instant on peut couper le process tel quel :
+→transformation de format (vers des .svg dans l’assets/ du githubPage)
+
+→ incorporation au bon endroit du site web (grace aux links gardés sur chaque slide)
+
+tu saurais faire ça ?
+

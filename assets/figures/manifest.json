@@ -1,0 +1,24 @@
+{
+  "index-vision": [
+    "assets/figures/index-vision/fig-01.png",
+    "assets/figures/index-vision/fig-02.png",
+    "assets/figures/index-vision/fig-03.png",
+    "assets/figures/index-vision/fig-04.png",
+    "assets/figures/index-vision/fig-05.png",
+    "assets/figures/index-vision/fig-06.png"
+  ],
+  "index-produit": [
+    "assets/figures/index-produit/fig-01.png",
+    "assets/figures/index-produit/fig-02.png"
+  ],
+  "produit-individuel": [
+    "assets/figures/produit-individuel/fig-01.png",
+    "assets/figures/produit-individuel/fig-02.png"
+  ],
+  "index-communs": [
+    "assets/figures/index-communs/fig-01.png"
+  ],
+  "index-rejoindre": [
+    "assets/figures/index-rejoindre/fig-01.png"
+  ]
+}
